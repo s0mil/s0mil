@@ -103,23 +103,6 @@ I've created logos, advertisements, menus, thumbnails and social-media content f
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s0mil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s0mil&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="165"/>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/s0mil/s0mil/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
 ## 💡 Currently Exploring
 
 ```text
